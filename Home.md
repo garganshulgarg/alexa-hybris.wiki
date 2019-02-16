@@ -20,6 +20,8 @@ Once you are logged in you may access the Alexa portal. Following Video Illustra
 
 https://www.useloom.com/share/4de5b4736bac4b6ea1d76ca7f4038a31
 
+The json file used in this is at location /alexa-hybris/src/main/resources/sample_files/alexa-skill-alexa-hybris.json
+
 6) Once Lambda function is deployed into S3, now its time to configure the end point url's of Lambda function and Alexa.
 Follwing video illustrates the same.
 

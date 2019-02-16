@@ -2,7 +2,7 @@ Welcome to the alexa-hybris wiki!
 
 Following are the steps required to integrate Alexa with Hybris:
 
-1) Clone the repository into local, for this eg. we will consider F:\dev
+1) Clone the repository into local, for this example we will consider F:\dev
 
 2) You will need an AWS account. Register by accessing the url https://eu-west-1.console.aws.amazon.com/
 Follwing video illustrates the same also you will need to generate the AWSAccessKeyId and AWSSecretKey which we will need to configure into eclipse.

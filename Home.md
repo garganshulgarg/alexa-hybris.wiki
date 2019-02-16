@@ -8,7 +8,7 @@ Following are the steps required to integrate Alexa with Hybris:
 Follwing video illustrates the same also you will need to generate the AWSAccessKeyId and AWSSecretKey which we will need to configure into eclipse.
 https://www.useloom.com/share/09c27aeb58194bfb9bc7aead126d1654
 
-3) After successful checkout of the project next step is to setup project in Eclipse. Following Video illustrates regarding the setup. 
+3) After successful checkout of the project next step is to setup project in Eclipse. During upload of Lambda function click on create S3 and IAM which is needed for upload. Following Video illustrates regarding the setup. 
 https://www.useloom.com/share/77afbc086d174ec0a972d44663a7a96f
 
 4) Following step illustrates the configuration of AWSAccessKeyId and AWSSecretKey into the Eclipse. Enter the values and save.

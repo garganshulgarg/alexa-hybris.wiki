@@ -28,3 +28,6 @@ https://www.useloom.com/share/c68388eb09794513bbe7a6289ba2bf4c
 7) Congratulations on completing all the steps now its time for testing our Alexa skill which is integrated and getting response from Hybris.
 
 https://www.useloom.com/share/da387303a5644d80b4a4ca1b26d133ea
+
+# Important Links for Reference:
+* https://docs.aws.amazon.com/toolkit-for-eclipse/v1/user-guide/welcome.html eclipse toolkit

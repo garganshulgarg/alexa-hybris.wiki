@@ -11,7 +11,7 @@ https://www.useloom.com/share/09c27aeb58194bfb9bc7aead126d1654
 3) After successful checkout of the project next step is to setup project in Eclipse. Following Video illustrates regarding the setup. 
 https://www.useloom.com/share/77afbc086d174ec0a972d44663a7a96f
 
-4) Follwing step illustrates the configuration of AWSAccessKeyId and AWSSecretKey into the Eclipse. Enter the values and save.
+4) Following step illustrates the configuration of AWSAccessKeyId and AWSSecretKey into the Eclipse. Enter the values and save.
 
 https://www.useloom.com/share/45919d2b75564527b0c0c6cf94baf42d
 
